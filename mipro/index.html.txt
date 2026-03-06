@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mitamitar</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="logo">MITAMITA</div>
+        <nav class="nav">
+            <a href="enlaceHome">Inicio</a>
+            <a href="enlaceNosotros">Nosotros</a>
+            <a href="enlaceProductos">Productos</a>
+            <a href="enlacePacks">Packs</a>
+            <a href="enlaceContacto">Contacto</a>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <h1>Conoce Nuestra Nueva Web</h1>
+        <a href="https://sonimitar.com" class="btn">Entrar</a>
+    </section>
+
+    <!-- PRODUCTOS -->
+    <section class="productos">
+        <h2>Productos</h2>
+
+        <div class="grid">
+            <a href="enlace1" class="card">
+                <img src="img/sonido.jpg" alt="">
+                <h3>Sonido</h3>
+                <p>Material de sonido para eventos de cualquier tamaño.</p>
+            </a>
+
+            <a href="enlace2" class="card">
+                <img src="img/iluminacion.jpg" alt="">
+                <h3>Iluminación</h3>
+                <p>Material de iluminación profesional.</p>
+            </a>
+
+            <a href="enlace3" class="card">
+                <img src="img/video.jpg" alt="">
+                <h3>Pantalla, Video y Accesorios</h3>
+                <p>Soluciones audiovisuales completas.</p>
+            </a>
+
+            <a href="enlace4" class="card">
+                <img src="img/estructuras.jpg" alt="">
+                <h3>Estructuras</h3>
+                <p>Estructuras profesionales para eventos.</p>
+            </a>
+
+            <a href="enlace5" class="card">
+                <img src="img/backline.jpg" alt="">
+                <h3>Backline y Mobiliario</h3>
+                <p>Alquiler de backline y mobiliario.</p>
+            </a>
+
+            <a href="enlace6" class="card">
+                <img src="img/electrica.jpg" alt="">
+                <h3>Infraestructura eléctrica</h3>
+                <p>Material y servicio técnico profesional.</p>
+            </a>
+        </div>
+    </section>
+
+    <!-- PACKS -->
+    <section class="packs">
+        <h2>Packs</h2>
+
+        <div class="grid">
+            <a href="enlace7" class="card">
+                <img src="img/pack-dj.jpg" alt="">
+                <h3>Pack DJ</h3>
+            </a>
+
+            <a href="enlace8" class="card">
+                <img src="img/pack-concierto.jpg" alt="">
+                <h3>Pack Concierto</h3>
+            </a>
+
+            <a href="enlace9" class="card">
+                <img src="img/pack-corporativo.jpg" alt="">
+                <h3>Pack Corporativo</h3>
+            </a>
+
+            <a href="enlace10" class="card">
+                <img src="img/pack-teatro.jpg" alt="">
+                <h3>Pack Teatro</h3>
+            </a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <h3>Mitamitar</h3>
+        <p>Soluciones audiovisuales para eventos. Sonido, iluminación, vídeo y backline con más de 20 años de experiencia.</p>
+
+        <p>Email: info@sonimitar.com</p>
+        <p>Teléfonos: 606 489 190 · 606 469 190 · 918 936 453</p>
+
+        <div class="social">
+            <a href="enlace11">Instagram</a>
+            <a href="enlace12">LinkedIn</a>
+            <a href="enlace13">Otra red</a>
+        </div>
+    </footer>
+
+</body>
+</html>

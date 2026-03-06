@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iluminación - Mitamitar</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header class="header">
+    <div class="logo">MITAMITA</div>
+</header>
+
+<section class="productos">
+    <h2>Iluminación</h2>
+
+    <div class="grid">
+        <a href="enlace19" class="card">
+            <img src="img/focos.jpg" alt="">
+            <h3>Focos LED</h3>
+            <p>Iluminación LED profesional.</p>
+        </a>
+
+        <a href="enlace20" class="card">
+            <img src="img/mesas-luz.jpg" alt="">
+            <h3>Mesas / Accesorios</h3>
+            <p>Control y accesorios de iluminación.</p>
+        </a>
+
+        <a href="enlace21" class="card">
+            <img src="img/cabezas.jpg" alt="">
+            <h3>Cabezas Móviles</h3>
+            <p>Iluminación móvil profesional.</p>
+        </a>
+
+        <a href="enlace22" class="card">
+            <img src="img/convencional.jpg" alt="">
+            <h3>Convencional</h3>
+            <p>Iluminación tradicional para eventos.</p>
+        </a>
+
+        <a href="enlace23" class="card">
+            <img src="img/fx.jpg" alt="">
+            <h3>FX</h3>
+            <p>Efectos especiales para escenarios.</p>
+        </a>
+    </div>
+</section>
+
+</body>
+</html>

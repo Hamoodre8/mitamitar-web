@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sonido - Mitamitar</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header class="header">
+    <div class="logo">MITAMITA</div>
+</header>
+
+<section class="productos">
+    <h2>Sonido</h2>
+
+    <div class="grid">
+        <a href="enlace14" class="card">
+            <img src="img/altavoces.jpg" alt="">
+            <h3>Altavoces</h3>
+            <p>Pincha para ver los distintos tipos de altavoces.</p>
+        </a>
+
+        <a href="enlace15" class="card">
+            <img src="img/microfonia.jpg" alt="">
+            <h3>Microfonía</h3>
+            <p>Pincha aquí para ver los distintos tipos de micrófonos.</p>
+        </a>
+
+        <a href="enlace16" class="card">
+            <img src="img/inalambrico.jpg" alt="">
+            <h3>Sistemas Inalámbricos</h3>
+            <p>Pincha aquí para ver los distintos sistemas inalámbricos.</p>
+        </a>
+
+        <a href="enlace17" class="card">
+            <img src="img/mesas.jpg" alt="">
+            <h3>Mesas de Mezclas</h3>
+            <p>Mesas profesionales para eventos.</p>
+        </a>
+
+        <a href="enlace18" class="card">
+            <img src="img/accesorios.jpg" alt="">
+            <h3>Accesorios</h3>
+            <p>Todo tipo de accesorios de sonido.</p>
+        </a>
+    </div>
+</section>
+
+</body>
+</html>
